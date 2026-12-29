@@ -1,6 +1,6 @@
 {
   "name": "本地实测可用 CMS V10 点播源",
-  "version": 2,
+  "version": 3,
   "sources": [
     {
       "name": "红牛资源",
@@ -36,6 +36,18 @@
       "name": "淘片资源",
       "url": "https://taopianapi.com/cjapi/mc10/vod/json.html",
       "detail": "https://taopianapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "虎牙资源",
+      "url": "https://www.huyaapi.com/api.php/provide/vod/",
+      "detail": "https://www.huyaapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "艾蛋影视",
+      "url": "https://lovedan.net/api.php/provide/vod/",
+      "detail": "https://lovedan.net",
       "isAdult": false
     }
   ],
